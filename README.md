@@ -34,6 +34,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Limit Login Attempts](http://wordpress.org/plugins/limit-login-attempts/) - Limit the number of login attempts possible.
 - [Simple Login Log](http://wordpress.org/plugins/simple-login-log/) - Simple log of user logins. Tracks user name, time of login, IP address and browser user agent.
+- [WebDecoy](https://wordpress.org/plugins/webdecoy/) - See which AI crawlers reach WordPress and which AI assistants send identifiable visits. Local reports work without an account or API key.
 
 ### Antispam
 
