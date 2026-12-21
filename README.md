@@ -35,6 +35,8 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Limit Login Attempts](http://wordpress.org/plugins/limit-login-attempts/) - Limit the number of login attempts possible.
 - [Simple Login Log](http://wordpress.org/plugins/simple-login-log/) - Simple log of user logins. Tracks user name, time of login, IP address and browser user agent.
 
+- [eval(base64_decode in WordPress files: what it means and how to clean it](https://wpcarerescue.com/en/wordpress-eval-base64-decode-malware/) - Explains what an encoded eval(base64_decode(...)) line in a WordPress file usually does, where it hides, and the order of steps to clean it.
+
 ### Antispam
 
 - [Akismet](http://akismet.com/) - Akismet filters out hundreds of millions of spam comments for WordPress sites.
