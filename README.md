@@ -48,6 +48,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [WooCommerce](http://www.woothemes.com/woocommerce/) - WooCommerce is a customizable, open-source eCommerce platform built on WordPress.
 - [Easy Digital Downloads](https://easydigitaldownloads.com/) - Everything you need to create your digital goods store in minutes.
+- [Plandalf](https://wordpress.org/plugins/plandalf/) - Add buy buttons and embedded Plandalf checkouts to WordPress pages.
 
 ## Database
 
