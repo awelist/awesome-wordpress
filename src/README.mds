@@ -1,44 +1,44 @@
 doc "Awesome WordPress" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/655119859.svg)](https://doi.org/10.5281/zenodo.19682094)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/655119859.svg)](https://doi.org/10.5281/zenodo.19682094)
 
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
   | > A curated list of resources for WordPress.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 toc = auto
   section "WordPress" {
-    | - [WordPress](http://wordpress.org/) - Website for WordPress open source software.
-    | - [GitHub](https://github.com/WordPress) - Github page for WordPress.
+    | - [WordPress](http://wordpress.org/) — Website for WordPress open source software.
+    | - [GitHub](https://github.com/WordPress) — Github page for WordPress.
   }
 
   section "Security" {
-    | - [Limit Login Attempts](http://wordpress.org/plugins/limit-login-attempts/) - Limit the number of login attempts possible.
-    | - [Simple Login Log](http://wordpress.org/plugins/simple-login-log/) - Simple log of user logins. Tracks user name, time of login, IP address and browser user agent.
+    | - [Limit Login Attempts](http://wordpress.org/plugins/limit-login-attempts/) — Limit the number of login attempts possible.
+    | - [Simple Login Log](http://wordpress.org/plugins/simple-login-log/) — Simple log of user logins. Tracks user name, time of login, IP address and browser user agent.
 
     section "Antispam" {
-      | - [Akismet](http://akismet.com/) - Akismet filters out hundreds of millions of spam comments for WordPress sites.
+      | - [Akismet](http://akismet.com/) — Akismet filters out hundreds of millions of spam comments for WordPress sites.
     }
   }
 
   section "SEO" {
-    | - [WordPress SEO](https://wordpress.org/plugins/wordpress-seo/) - This WordPress SEO plugin helps you with your search engine optimization.
-    | - [All in One SEO Pack](http://wordpress.org/plugins/all-in-one-seo-pack/) -  Works out of the box for beginners, and has advanced features and an API for developers.
+    | - [WordPress SEO](https://wordpress.org/plugins/wordpress-seo/) — This WordPress SEO plugin helps you with your search engine optimization.
+    | - [All in One SEO Pack](http://wordpress.org/plugins/all-in-one-seo-pack/) —  Works out of the box for beginners, and has advanced features and an API for developers.
   }
 
   section "eCommerce" {
-    | - [WooCommerce](http://www.woothemes.com/woocommerce/) - WooCommerce is a customizable, open-source eCommerce platform built on WordPress.
-    | - [Easy Digital Downloads](https://easydigitaldownloads.com/) - Everything you need to create your digital goods store in minutes.
+    | - [WooCommerce](http://www.woothemes.com/woocommerce/) — WooCommerce is a customizable, open-source eCommerce platform built on WordPress.
+    | - [Easy Digital Downloads](https://easydigitaldownloads.com/) — Everything you need to create your digital goods store in minutes.
   }
 
   section "Database" {
-    | - [WP Optimize](http://wordpress.org/plugins/wp-optimize/) - Cleans your database, compresses your images and caches your site.
+    | - [WP Optimize](http://wordpress.org/plugins/wp-optimize/) — Cleans your database, compresses your images and caches your site.
   }
 
   section "Frameworks" {
-    | - [_s](http://underscores.me/) - Starter theme.
+    | - [_s](http://underscores.me/) — Starter theme.
   }
 
   section "Contribute" {
